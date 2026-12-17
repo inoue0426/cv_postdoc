@@ -11,6 +11,7 @@
 \documentclass[11pt]{article}
 \newcommand{\documentlabel}{Curriculum Vitae}
 \input{cv-style.tex}
+\titlespacing*{\section}{0pt}{12pt}{6pt}
 
 % Name and contact information
 \def\name{Yoshitaka Inoue}
@@ -150,7 +151,7 @@
 % Section: Preprints
 \cvsection{Preprints}
 {\small\textsuperscript{*} Equal contribution.}\par
-\begin{enumerate}[label={P\arabic*.}]
+\begin{enumerate}[label={P\arabic*.},itemsep=3pt,topsep=3pt]
     \entryspace\item \textbf{Inoue, Y.}\textsuperscript{*}, Jeong, M.\textsuperscript{*}, Hero, A., Kuang, R., \& Luna, A. (2026).
     PerturbRx: Learning Treatment-Conditioned Latent Transitions from Single-Cell Perturbations for Patient Drug Response. \href{https://arxiv.org/abs/2608.21349}{[arXiv]} \href{https://anonymous.4open.science/r/PerturbRx/README.md}{[Code]}.
 
@@ -173,7 +174,7 @@
 % Section: Oral Presentations
 % Titles are shortened here; full paper and workshop titles appear in Publications.
 \cvsection{Oral Presentations}
-\begin{itemize}[leftmargin=*,itemsep=6pt,topsep=3pt]
+\begin{itemize}[leftmargin=*,itemsep=2pt,topsep=2pt]
     \item[] \textbf{scVGAE: A ZINB-Based Variational Graph Autoencoder for Single-Cell RNA-Seq Imputation}\par\nobreak
     {\small\color{CvMuted}IEEE BIBM 2026 $\cdot$ Net-AI-BHI Workshop $\cdot$ Dallas, TX}
 
@@ -194,7 +195,7 @@
 % Section: Poster Presentations
 % Compact venue summary; full paper titles are listed in Publications.
 \cvsection{Poster Presentations}
-\begin{itemize}[leftmargin=*,itemsep=6pt,topsep=3pt]
+\begin{itemize}[leftmargin=*,itemsep=2pt,topsep=2pt]
     \item[] \textbf{PerturbRx: Learning Treatment-Conditioned Latent Transitions for Patient Drug Response}\par\nobreak
     {\small\color{CvMuted}NeurIPS World Models for High-Stakes Health Workshop (2026; published) $\cdot$ NECB (2026; Boston, MA)}
 
@@ -221,7 +222,6 @@
 
 
 % Section: Awards and Fellowships
-\newpage
 \cvsection{Fellowships, Awards, and Honors}
 \begin{itemize}[leftmargin=*]
     \cventry{NIH Predoctoral Research Fellowship}{}{2024--Present}

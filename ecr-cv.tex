@@ -41,22 +41,24 @@
 \end{center}
 
 % Section: Education
+\begingroup
+\titlespacing*{\section}{0pt}{9pt}{5pt}
+\setlist[itemize,1]{itemsep=4pt}
 \cvsection{Education}
 \begin{itemize}[leftmargin=*]
-    \cventry{Ph.D. Candidate in Computer Science and Engineering}{University of Minnesota}{2021--Present}\\
-    Twin Cities, USA; Advisor: Prof. Rui Kuang; NIH Research Advisor: Dr. Augustin Luna\\
-    Expected graduation: Late August 2027
+    \cventry{Ph.D. Candidate in Computer Science and Engineering}{University of Minnesota, Twin Cities, USA (expected August 2027)}{2021--Present}\\
+    Adviser: Prof. Rui Kuang; NIH Research Adviser: Dr. Augustin Luna
     
     \cventry{M.Eng. in Information Science}{Nara Institute of Science and Technology, Japan}{2017--2019}\\
-    Advisor: Prof. Shigehiko Kanaya
+    Adviser: Prof. Shigehiko Kanaya
     
     \cventry{B.Sc. in Biological Science}{Kumamoto University, Japan}{2012--2017}\\
-    Advisor: Prof. Susumu Takio
+    Adviser: Prof. Susumu Takio
 \end{itemize}
 
 % Section: Research Interests
 \cvsection{Research Interests}
-I study drug-induced cellular state transitions from single-cell perturbation data to predict patient treatment response, focusing on identifiability, representation learning, uncertainty-aware cross-domain transfer, and graph-based biomedical reasoning.
+I develop machine learning methods to predict patient drug responses from single-cell perturbation data. I study identifiability, representation learning, and transfer from cell lines to patients.
 
 % Section: Research Experience
 \cvsection{Research Experience}
@@ -64,18 +66,14 @@ I study drug-induced cellular state transitions from single-cell perturbation da
     \cventry{Incoming Research Intern, Data, AI, and Genome Sciences}{Merck \& Co., Inc., Cambridge, MA, USA}{May--Aug 2027}\\
     2027 Future Talent Program; Research focus: In Silico Perturbation
 
-    \cventry{Predoctoral Fellow}{National Library of Medicine / National Cancer Institute, NIH}{2024--Present}\\
-    Adviser: Dr. Augustin Luna
+    \cventry{Predoctoral Fellow}{National Library of Medicine / National Cancer Institute, NIH (Adviser: Dr. Augustin Luna)}{2024--Present}
     \begin{itemize}
-        \item Develop perturbation models (Tahoe-100M), heterogeneous GNNs, and LLM-based reasoning for cell-line-to-patient drug-response transfer and drug--target assessment.
+        \item Co-developed PerturbRx to learn drug- and dose-dependent cellular responses from Tahoe-100M and predict patient treatment outcomes.
+        \item Curated OncoResponse, linking transcriptomic data with treatment outcomes for over 3,000 patients across 39 cohorts.
+        \item Analyzed bulk and single-cell RNA-seq data with NCI collaborators to investigate acquired Acetalax resistance in prostate cancer and the relationship between SLFN11 expression, cell-cycle progression, and DNA replication in clonal cancer cells.
     \end{itemize}
 
-    \cventry{Google Summer of Code Mentor}{Google Summer of Code}{2023--2024}
-    \begin{itemize}
-        \item Mentored open-source projects on PyTorch Geometric datasets and multi-tool LLM aggregation for biomedical analysis, providing project planning, technical guidance, and progress reviews.
-    \end{itemize}
-
-    \cventry{Google Summer of Code Contributor}{Google Summer of Code}{2022}
+    \cventry{Google Summer of Code Contributor}{}{2022}
     \begin{itemize}
         \item Developed an open-source drug-response prediction pipeline.
     \end{itemize}
@@ -88,6 +86,8 @@ I study drug-induced cellular state transitions from single-cell perturbation da
     \cventry{Visiting Scholar}{UC Davis Genome Center, University of California, Davis}{Jan--Mar 2018}\\[-1pt]
     {\small Three-month research visit in metabolomics and cheminformatics (Fiehn Lab; Dr. Tobias Kind).}
 \end{itemize}
+
+\endgroup
 
 % Section: Peer-Reviewed Publications
 \cvsection{Selected Peer-reviewed Journal Articles}
@@ -114,7 +114,7 @@ I study drug-induced cellular state transitions from single-cell perturbation da
 \end{enumerate}
 
 % Section: Conference and Workshop Papers
-\cvsection{Peer-reviewed Conference Papers}
+\cvsection{Peer-reviewed Workshop Papers}
 {\small\textsuperscript{*} Equal contribution.}\par
 \begin{enumerate}[label={C\arabic*.}]
     \entryspace\item \textbf{Inoue, Y.} (2026).
@@ -129,7 +129,7 @@ I study drug-induced cellular state transitions from single-cell perturbation da
     \textit{6th Workshop on Biomedical Informatics Applications in Translational Research and Rare Diseases}, IEEE BIBM 2026 proceedings.
 
     \entryspace\item \textbf{Inoue, Y.}\textsuperscript{*}, Jeong, M.\textsuperscript{*}, Hero, A., Kuang, R., \& Luna, A. (2026).
-    \href{https://inoue0426.github.io/publications/}{PerturbRx: Learning Treatment-Conditioned Latent Transitions from Single-Cell Perturbations for Patient Drug Response}.
+    \href{https://arxiv.org/abs/2608.21349}{PerturbRx: Learning Treatment-Conditioned Latent Transitions from Single-Cell Perturbations for Patient Drug Response}.
     \textit{NeurIPS Workshop on World Models for High-Stakes Health (WMHS)}. 
 
     \entryspace\item \textbf{Inoue, Y.}, Song, T., Wang, X., Luna, A., \& Fu, T. (2026).
@@ -151,7 +151,7 @@ I study drug-induced cellular state transitions from single-cell perturbation da
 \begin{enumerate}[label={P\arabic*.},itemsep=3pt,topsep=3pt]
     \entryspace\item \textbf{Inoue, Y.}\textsuperscript{*}, Jeong, M.\textsuperscript{*}, Hero, A., Kuang, R., \& Luna, A. (2026).
     \href{https://arxiv.org/abs/2608.21349}{PerturbRx: Learning Treatment-Conditioned Latent Transitions from Single-Cell Perturbations for Patient Drug Response}.
-    \textit{arXiv}. \href{https://anonymous.4open.science/r/PerturbRx/README.md}{[Code]}.
+    \textit{arXiv}. \href{https://anonymous.4open.science/r/PerturbRx/README.md}{[Code]}. Under review.
 
     \entryspace\item \textbf{Inoue, Y.}, Song, T., Wang, X., Kuang, R., Fu, T., \& Luna, A. (2026).
     \href{https://arxiv.org/abs/2408.13378}{DrugAgent: Reliable Multi-Agent Integration of Conflicting Biomedical Evidence for Drug--Target Interaction Assessment}.
@@ -196,7 +196,7 @@ I study drug-induced cellular state transitions from single-cell perturbation da
 \cvsection{Poster Presentations}
 \begin{itemize}[leftmargin=*,itemsep=2pt,topsep=2pt]
     \item[] \textbf{PerturbRx: Learning Treatment-Conditioned Latent Transitions for Patient Drug Response}\par\nobreak
-    {\small\color{CvMuted}NeurIPS World Models for High-Stakes Health Workshop (2026; published) $\cdot$ NECB (2026; Boston, MA)}
+    {\small\color{CvMuted}NeurIPS World Models for High-Stakes Health Workshop (2026) $\cdot$ NECB (2026; Boston, MA)}
 
     \item[] \textbf{DrugAgent: Biomedical Evidence Integration and Drug Repurposing}\par\nobreak
     {\small\color{CvMuted}DL4Sci Summer School (2026; Berkeley, CA) $\cdot$ ICML FM4LS Workshop (2026) $\cdot$ ICLR MLGenX Workshop (2025)}
@@ -230,13 +230,18 @@ I study drug-induced cellular state transitions from single-cell perturbation da
 
 
 % Section: Teaching
-\cvsection{Teaching}
+\cvsection{Teaching and Mentoring}
 \begin{itemize}[leftmargin=*]
-    \item[] \textbf{Teaching Assistant}, Department of Computer Science and Engineering, University of Minnesota, Twin Cities
+    \cventry{Google Summer of Code Mentor}{}{2023--2024}
     \begin{itemize}
-        \item CSCI 5481 Computational Techniques for Genomics (Fall 2021) --- Instructor: R. Kuang
-        \item CSCI 5461 Functional Genomics, Systems Biology, and Bioinformatics (Spring 2022) --- Instructor: R. Kuang
-        \item CSCI 5521 Introduction to Machine Learning (Fall 2022 -- Fall 2023) --- Instructors: R. Kuang, C. Q. Zhao
+        \item Mentored two contributors on PyTorch Geometric datasets and multi-tool LLM aggregation for biomedical analysis, providing technical guidance and reviewing progress.
+    \end{itemize}
+
+    \cventry{Teaching Assistant}{Department of Computer Science and Engineering, University of Minnesota, Twin Cities}{2021--2023}
+    \begin{itemize}
+        \item CSCI 5481 Computational Techniques for Genomics (Fall 2021, R.~Kuang)
+        \item CSCI 5461 Functional Genomics, Systems Biology, and Bioinformatics (Spring 2022, R.~Kuang)
+        \item CSCI 5521 Introduction to Machine Learning (Fall 2022 -- Fall 2023, R.~Kuang, C.~Q.~Zhao)
     \end{itemize}
 \end{itemize}
 
@@ -261,13 +266,13 @@ I study drug-induced cellular state transitions from single-cell perturbation da
     Graph neural networks and heterogeneous graphs; autoencoders and latent-state models; representation learning; domain adaptation and transfer learning; treatment-conditioned transition modeling; LLM-based agents and retrieval-augmented generation; interpretable machine learning.
 
     \item[] \textbf{Computational Biology:}
-    Single-cell and bulk RNA-seq; pharmacogenomics and drug-response modeling; perturbation and functional genomics; cancer genomics; biological network analysis; multi-omics integration; biomedical knowledge graphs.
+    Single-cell and bulk RNA-seq analysis; differential expression and pathway enrichment analysis; pharmacogenomics and drug-response modeling; perturbation and functional genomics; cancer genomics; biological network analysis; multi-omics integration; biomedical knowledge graphs.
 
     \item[] \textbf{Frameworks:}
     PyTorch; PyTorch Geometric; Hugging Face Transformers and Accelerate; scikit-learn; LangChain; AutoGen.
 
     \item[] \textbf{Computational Infrastructure:}
-    Slurm; HPC; distributed PyTorch training (Distributed Data Parallel, DDP; up to 8 NVIDIA H200 GPUs); Hugging Face Accelerate; parallel GPU experimentation at 50+ GPU scale; CUDA; Docker.
+    Slurm; PyTorch DDP (up to 8 NVIDIA H200 GPUs); parallel experiments across 50+ GPUs; CUDA; Docker.
 \end{itemize}
 
 \end{document}
